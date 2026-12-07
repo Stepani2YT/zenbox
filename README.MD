@@ -54,6 +54,12 @@ cl /std:c++17 /O2 /EHsc /utf-8 zenbox.cpp /Fe:zenbox.exe
 ```bash
 g++ -std=c++17 -O2 zenbox.cpp -o zenbox.exe -lwinmm
 ```
+Python компиляция
+
+```bash
+pip install pyinstaller
+pyinstaller zenbox.py
+```
 
 ## Структура проекта
 
