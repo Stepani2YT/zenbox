@@ -4,7 +4,7 @@
 
 ## Скачать готовую сборку
 
-Готовые версии для Windows доступны в разделе [Releases](https://github.com):
+Готовые версии для Windows доступны в разделе Releases:
 
 * **[Zenbox compiled on C++](https://github.com/Stepani2YT/zenbox/releases/tag/C%2B%2B)** — автономный `zenbox.exe`, не требует установки Python и библиотек.
 * **[Python version](https://github.com/Stepani2YT/zenbox/releases/tag/Python)** — готовая версия на Python(медленная и старая).
