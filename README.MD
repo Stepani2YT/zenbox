@@ -6,8 +6,8 @@
 
 Готовые версии для Windows доступны в разделе [Releases](https://github.com):
 
-* **[Zenbox compiled on C++ (Latest)](https://github.com/Stepani2YT/zenbox/releases/tag/C%2B%2B)** — автономный `zenbox.exe`, не требует установки Python и библиотек.
-* **[Python version]https://github.com/Stepani2YT/zenbox/releases/tag/Python)** — готовая версия на Python(медленная и старая).
+* **[Zenbox compiled on C++](https://github.com/Stepani2YT/zenbox/releases/tag/C%2B%2B)** — автономный `zenbox.exe`, не требует установки Python и библиотек.
+* **[Python version](https://github.com/Stepani2YT/zenbox/releases/tag/Python)** — готовая версия на Python(медленная и старая).
 
 ## Особенности
 
